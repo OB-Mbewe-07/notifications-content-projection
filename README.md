@@ -1,7 +1,5 @@
-**Here's a complete, in-depth README.md** you can copy and paste directly into your repository:
 
 ---
-
 # Angular Content Projection Demo
 
 A clean, modern Angular 18+ standalone project built to deeply demonstrate **content projection** (`ng-content`) — one of Angular’s most powerful and often misunderstood features.
@@ -9,7 +7,6 @@ A clean, modern Angular 18+ standalone project built to deeply demonstrate **con
 This repository shows real-world examples of how to create highly reusable, flexible UI components by letting the **parent component decide the content** while the **child component controls the layout and styling**.
 
 ---
-
 ## 📋 Table of Contents
 - [Overview](#overview)
 - [What is Content Projection?](#what-is-content-projection)
